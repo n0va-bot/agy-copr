@@ -89,5 +89,5 @@ install -Dpm0644 %{buildroot}/opt/Antigravity/LICENSES.chromium.html %{buildroot
 %{_datadir}/pixmaps/%{name}.png
 
 %changelog
-* Sat Dec 05 2026 n0va <n0va@example.com> - 2.37.0-1
+* Sun Dec 06 2026 n0va <n0va@example.com> - 2.37.0-1
 - Update to version 2.37.0
